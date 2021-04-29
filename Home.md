@@ -1,4 +1,4 @@
-Welcome to the neural-profiling wiki!
+Welcome to the neural-profiling wiki!  
 Owner: Michael Bornholdt
 
 Pages: 
