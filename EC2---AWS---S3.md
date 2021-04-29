@@ -6,4 +6,4 @@ Instance P2, because I think its the smallest GPU instance.
 Security Groups: SSH, Source: my local IP at the Broad
 
 Screenshot of details: 
-[](file:///Users/mbornhol/Desktop/Screen%20Shot%202021-04-29%20at%204.17.59%20PM.png)
+<img width="1350" alt="Screen Shot 2021-04-29 at 4 20 37 PM" src="https://user-images.githubusercontent.com/56402523/116613784-19f0aa80-a907-11eb-8417-26c7e042dd8e.png">
