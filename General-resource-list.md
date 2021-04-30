@@ -2,8 +2,8 @@
 
 **General/random onboarding page**: 
 - https://broadinstitute.atlassian.net/wiki/spaces/IP/pages/21726373/Orientation+for+Profiling+Imaging+Platform
-- Click on the GitHub links to find example repos
-Example GitHub page: https://github.com/broadinstitute/cell-health
+- Example GitHub page: https://github.com/broadinstitute/cell-health
+- Image Profiling group wiki: http://ipwiki.bitnamiapp.com/AWS_(Amazon_Web_Services)
 
 ## Michaels Resources
 Drive folder: https://drive.google.com/drive/u/0/folders/1MJMd0L-wf7P1BcjxiX1gutxlPveFKAkT
