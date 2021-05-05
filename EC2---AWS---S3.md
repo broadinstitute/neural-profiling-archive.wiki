@@ -9,6 +9,10 @@ Screenshot of details:
 <img width="1350" alt="Screen Shot 2021-04-29 at 4 20 37 PM" src="https://user-images.githubusercontent.com/56402523/116613784-19f0aa80-a907-11eb-8417-26c7e042dd8e.png">
 
 
+## important commands
 How to pull from S3: 
 aws s3 cp s3://my_bucket/my_folder/my_file.ext my_copied_file.ext
 use --recursive to pull folders
+
+upload to EC2: 
+scp -i /path/my-key-pair.pem /path/my-file.txt ec2-user@my-instance-public-dns-name:path/
