@@ -16,3 +16,8 @@ use --recursive to pull folders
 
 upload to EC2: 
 scp -i /path/my-key-pair.pem /path/my-file.txt ec2-user@my-instance-public-dns-name:path/
+
+
+
+Tipps and tricks: 
+ 2>&1 | tee logs/6_log_profile_1.txt
