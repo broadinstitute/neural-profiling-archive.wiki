@@ -21,3 +21,15 @@ scp -i /path/my-key-pair.pem /path/my-file.txt ec2-user@my-instance-public-dns-n
 
 Tipps and tricks: 
  2>&1 | tee logs/6_log_profile_1.txt
+
+
+## Creating new Images 
+Go to Volumes, make new or use existing
+Actions -> attach 
+
+Then on bash: 
+`lslbk` check the name
+
+`sudo mkfs -t ext4 /dev/VOLUMENAME`
+`sudo mount /dev/VOLUMENAME /home/ubuntu/TARGETNAME`
+`sudo chmod 777 ~/TARGETNAME/`
