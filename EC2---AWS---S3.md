@@ -38,3 +38,5 @@ Then on bash:
 `sudo chmod 777 ~/TARGETNAME/`
 
 Mounting more volume: sudo resize2fs /dev/xvdf
+
+python3 deepprofiler --root=/home/ubuntu/dp/features1/ --config=config.json --metadata=medium_index.csv profile 2>&1 | tee logs/12_medium_run.txt
