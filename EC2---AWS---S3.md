@@ -36,3 +36,5 @@ Then on bash:
 `sudo mkfs -t ext4 /dev/VOLUMENAME`
 `sudo mount /dev/VOLUMENAME /home/ubuntu/TARGETNAME`
 `sudo chmod 777 ~/TARGETNAME/`
+
+Mounting more volume: sudo resize2fs /dev/xvdf
