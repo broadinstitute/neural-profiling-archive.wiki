@@ -3,4 +3,4 @@ Owner: Michael Bornholdt
 
 Pages: 
 - [['[Personal] Resource List']]
-- EC2 / AWS / S3
+- [[EC2 AWS S3]]
