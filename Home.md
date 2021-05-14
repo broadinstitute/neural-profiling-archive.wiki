@@ -16,7 +16,7 @@ Project in one line:
 
 # Wiki Pages
 ## Project-specific
-- [[EC2, AWS and S3]]
+- [[EC2, DGX and S3]]
 
 ## Personal
 - [[Personal Resource List]]
