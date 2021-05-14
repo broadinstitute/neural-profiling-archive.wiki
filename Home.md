@@ -2,5 +2,5 @@ Welcome to the neural-profiling wiki!
 Owner: Michael Bornholdt
 
 Pages: 
-- general resources
+- [[Personal ]]
 - EC2 / AWS / S3
