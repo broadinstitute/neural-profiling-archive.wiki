@@ -1,3 +1,5 @@
+This Wiki is a general knowledge page on Cloud computing and useful things to know when working on AWS or the DGX
+
 # Running EC2 Instances
 Read: 
 http://ipwiki.bitnamiapp.com/AWS_(Amazon_Web_Services)
