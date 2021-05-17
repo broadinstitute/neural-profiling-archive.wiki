@@ -17,6 +17,6 @@ Project in one line:
 # Wiki Pages
 ## Project-specific
 - [[EC2, DGX and S3]]
-
+- [[DeepProfiler]]
 ## Personal
 - [[Personal Resource List]]
