@@ -25,3 +25,10 @@ The extracted locations can be found on S3. `backup_locations` holds the large c
 These can be extracted via the https://github.com/cytomining/DeepProfiler/commit/accd19c3765bbc44d9307bd6d10522b469b3aab7 script from Juan
 
 The extraction scripts used to generate these files can be found in this repo under `pre-trained/data`
+
+BEWARE: 
+1. The filenames of the location files are Plate/Well-Site-Nuclei.csv for the input (e.g. SQ0014812/B02-4-Nuclei.csv) 
+2. The output filenames (the profiles per site) are PLate/Well_Site.npz (e.g. SQ0014812/B02_4.npz)
+3. The image size in my current experiment is 1080x1080. This may change so always check the size of your images and check the values in your location files. Plot them to be sure that they are correct! 
+4. The filenames of the location files on the DGX are incorrect, they have the same Nomenklatur as the images.
+5. Sometimes location files or images are just missing or empty. This is the case for: SQ00015208/B22-5, ... 
