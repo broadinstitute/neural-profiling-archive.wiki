@@ -50,3 +50,6 @@ sudo chmod 777 ~/TARGETNAME/
 ```
 After increasing the size of a volume: 
 `sudo resize2fs /dev/xvdf`
+
+## MISC
+Use tmux and more importantly detach your sessions so that they don't break once you have lost ssh connection!
