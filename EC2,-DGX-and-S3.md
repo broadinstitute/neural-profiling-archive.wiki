@@ -23,7 +23,7 @@ Read the
 
 ### Choosing an instance type 
 For DeepProfiler, we want to optimize the speed of the training and profiling. This means using Tensorflow on GPUs. Even the smallest GPU instance improves the speed of DeeeProfiler (DP) by 40 fold.
-The instances I have tried out so far are the P2 and P3 families. The P2 is the cheapest of all.
+The instances I have tried out so far are the P2 and P3 families. The P2 seems to be the cheapest of the GPU instances.
 
 ### Details of launching:
 Security Groups: SSH, Source: my local IP at the Broad
@@ -31,27 +31,22 @@ Security Groups: SSH, Source: my local IP at the Broad
 Screenshot of details: 
 <img width="1350" alt="Screen Shot 2021-04-29 at 4 20 37 PM" src="https://user-images.githubusercontent.com/56402523/116613784-19f0aa80-a907-11eb-8417-26c7e042dd8e.png">
 
-## Important commands:
+## Important commands for cloud computing:
 
-upload to EC2: 
-scp -i /path/my-key-pair.pem /path/my-file.txt ec2-user@my-instance-public-dns-name:path/
+Move files from EC2 to local or vice versa: 
+`scp -i /path/my-key-pair.pem /path/my-file.txt ubuntu@my-instance-public-dns-name:path/`
+`scp -i /path/my-key-pair.pem ubuntu@my-instance-public-dns-name:path/` /path/my-file.txt 
 
+Send all bash output to the logfile while also displaying in the terminal
+`yourcommand 2>&1 | tee logs/logfile.txt`
 
-Tipps and tricks: 
- 2>&1 | tee logs/6_log_profile_1.txt
-
-
-## Creating new Images 
-Go to Volumes, make new or use existing
-Actions -> attach 
-
-Then on bash: 
-`lslbk` check the name
-
-`sudo mkfs -t ext4 /dev/VOLUMENAME`
-`sudo mount /dev/VOLUMENAME /home/ubuntu/TARGETNAME`
-`sudo chmod 777 ~/TARGETNAME/`
-
-Mounting more volume: sudo resize2fs /dev/xvdf
-
-python3 deepprofiler --root=/home/ubuntu/dp/features1/ --config=config.json --metadata=medium_index.csv profile 2>&1 | tee logs/12_medium_run.txt
+Attach your volume to this instance
+```
+mkdir TARGETNAME
+# check the name of the volume
+lsblk
+sudo mount /dev/VOLUMENAME /home/ubuntu/TARGETNAME
+sudo chmod 777 ~/TARGETNAME/
+```
+After increasing the size of a volume: 
+`sudo resize2fs /dev/xvdf`
