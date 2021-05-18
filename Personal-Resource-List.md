@@ -32,42 +32,6 @@ Cytominer-eval includes many evaluation methods including
 - average Precision 
 (we could add more here)
 
-## LINCS dataset
-https://github.com/broadinstitute/lincs-cell-painting
-Level 1-3 data. Different Normilizations: https://github.com/broadinstitute/lincs-cell-painting/tree/master/profiles/2016_04_01_a549_48hr_batch1 
-
-Level 5 consensus data: https://github.com/broadinstitute/lincs-cell-painting/tree/master/consensus/2016_04_01_a549_48hr_batch1
-
-### Metadata
-Broad sample ID, pertubation, MOA mapping: https://github.com/broadinstitute/lincs-cell-painting/blob/master/metadata/moa/repurposing_info_external_moa_map_resolved.tsv
-Plate map Log (ie which plate map has which perturbation in which well: https://github.com/broadinstitute/lincs-cell-painting/tree/master/metadata/platemaps/2016_04_01_a549_48hr_batch1/platemap
-Plate code, Plate map, Batch mapping: https://github.com/broadinstitute/lincs-cell-painting/blob/master/metadata/platemaps/2016_04_01_a549_48hr_batch1/barcode_platemap.csv
-
-### Cell centers
-Cell centers to the LINCS data can be found on the DGX. Those however are from the Unet and may be different from what CellProfiler/Cytominer is using. That is found on S3 in form of SQLite files 
-https://imaging-platform.s3.us-east-1.amazonaws.com/projects/2015_10_05_DrugRepurposing_AravindSubramanian_GolubLab_Broad/workspace/backend/2016_04_01_a549_48hr_batch1
-These can be extracted via the https://github.com/cytomining/DeepProfiler/commit/accd19c3765bbc44d9307bd6d10522b469b3aab7 script from Juan
-
-## DeepProfiler
-DeepProfiler repo. Check out Wiki for installation.
-repohttps://github.com/cytomining/DeepProfiler
-
-Juan's repo for experimental data and results with DP. Part of the repo includes some metrics that are important (and may need to be added to cyto eval) https://github.com/broadinstitute/DeepProfilerExperiments/tree/master/ta-orf
-
-### DGX data 
-There DP project on DGX which holds some images and metadata for the LINCS project. The Metadata is up to date, the locations maybe not. 
-
-# Infrastructure
-
-## DGX 
-DGX01 is a IP group specific server which has some computing power and can be used for small calculations. 
-Sign in via Google or better via ? 
-http://dgx01.broadinstitute.org
-
-## EC2
-internal Wiki on how to set up AWS servers
-http://ipwiki.bitnamiapp.com/AWS_(Amazon_Web_Services)
-How to connect to EC2s https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstancesLinux.html
 
 
 # Other Stuff
