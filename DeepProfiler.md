@@ -6,6 +6,14 @@ DeepProfiler repo: https://github.com/cytomining/DeepProfiler
 Juan's repo for experimental data and results with DP. Part of the repo includes some metrics that are important (and may need to be added to cyto-eval) https://github.com/broadinstitute/DeepProfilerExperiments/tree/master/ta-orf
 
 ## Installation
+First, check out the [installation guide](https://github.com/cytomining/DeepProfiler/wiki/1.-Installing-DeepProfiler) on DeepProfiler. 
+Here is my guide to the installation :) 
+
+1. Do not use conda. Install and use virtual env and pip instead. 
+2. Make sure your pip is up to date.
+3. I am not 100% sure, but python 3.6 seems to be the safer option than 3.8.X since you will be running an old tensorflow (TF)
+4. git clone the DeepProfiler (DP) repo and then `pip install -e`
+5. Manually add 
 
 
 ## Speeds 
