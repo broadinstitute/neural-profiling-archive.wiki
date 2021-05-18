@@ -5,11 +5,28 @@ DeepProfiler repo: https://github.com/cytomining/DeepProfiler
 
 Juan's repo for experimental data and results with DP. Part of the repo includes some metrics that are important (and may need to be added to cyto-eval) https://github.com/broadinstitute/DeepProfilerExperiments/tree/master/ta-orf
 
-## Installation
+# Installation
 First, check out the [installation guide](https://github.com/cytomining/DeepProfiler/wiki/1.-Installing-DeepProfiler) on DeepProfiler. 
 If you want a more detailed guide with some troubleshooting help, here is my guide to the installation :) 
 [[Installing DeepProfiler]]
 
+# Running your first pre-trained net
+Most problems you will encounter stem from a wrong config, so make sure you have checked everything: 
+[ ] - The size of the images aligns with the location files and the size in the config
+[ ] - The file names of the images align with the index.csv
+[ ] - The file names of the locations follow the right convention
+[ ] - You have at least two wells per plate
+[ ] - Make sure the correct CUDA and cuDNN are installed and the paths are correct
+
+## CUDA and cuDNN 
+Ask Nikita, this is still voodo magic to me.
+https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html
+https://developer.nvidia.com/rdp/cudnn-archive
+https://stackoverflow.com/questions/50622525/which-tensorflow-and-cuda-version-combinations-are-compatible
+
+
+
+# Experimental results
 
 ## Speeds 
 Here I log the speeds at which the models run on different instances.
