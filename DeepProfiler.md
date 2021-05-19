@@ -20,6 +20,10 @@ Most problems you will encounter stem from a wrong config, so make sure you have
 - [ ] You have at least two wells per plate
 - [ ] Make sure the correct CUDA and cuDNN are installed and the paths are correct
 
+```
+python3 deepprofiler --root=/home/ubuntu/dp/features1/ --config=config.json --metadata=index_60.csv profile > logs/19_1.txt &
+```
+
 ## CUDA and cuDNN 
 Ask Nikita, this is still voodo magic to me.  
 https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html.  
