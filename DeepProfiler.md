@@ -26,6 +26,11 @@ python3 deepprofiler --root=/home/ubuntu/dp/features1/ --config=config.json --me
 
 ## CUDA and cuDNN 
 Ask Nikita, this is still voodo magic to me.  
+Depending on the GPU, you may need to adapt the CUDA and cuDNN versions. Currently, I am running
+
+CUDA 10.0.0 and cuDNN 7.4.x
+
+Check out these pages to see what versions you need for what TF version:  
 https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html.  
 https://developer.nvidia.com/rdp/cudnn-archive.  
 https://stackoverflow.com/questions/50622525/which-tensorflow-and-cuda-version-combinations-are-compatible. 
