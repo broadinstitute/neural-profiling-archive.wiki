@@ -1,6 +1,3 @@
-
-***
-# DeepProfiler
 DeepProfiler is a core part of this project since it gives me the framework to run and train networks on the cell images.
 
 DeepProfiler repo: https://github.com/cytomining/DeepProfiler
