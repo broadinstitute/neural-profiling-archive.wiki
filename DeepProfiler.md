@@ -18,7 +18,7 @@ Most problems you will encounter stem from a wrong config, so make sure you have
 - [ ] Make sure the correct CUDA and cuDNN are installed and the paths are correct
 
 ```
-python3 deepprofiler --root=/home/ubuntu/dp/features1/ --config=config.json --metadata=index_60.csv profile > logs/19_1.txt &
+python3 deepprofiler --root=/home/ubuntu/project_dir/ --config=config.json --metadata=index_60.csv profile > logs/19_1.txt &
 ```
 
 ## CUDA and cuDNN 
@@ -60,5 +60,7 @@ GPU P2 Tesla K80
 This is the next generation after P2s
 P3 runs a NVIDIA Tesla V100
 ~ 2.2 seconds per site
+
+The overall time it took was about a week. Although the runtime was probably closer to 5 days.
 
 ### Next higher generation
