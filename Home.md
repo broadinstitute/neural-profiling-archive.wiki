@@ -19,5 +19,6 @@ Project in one line:
 - [[EC2, DGX and S3]]
 - [[DeepProfiler]]
 - [[LINCS dataset]]
+- [[DeepProfiler-Docker]]
 ## Personal
 - [[Personal Resource List]]
