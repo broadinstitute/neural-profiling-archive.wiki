@@ -7,3 +7,5 @@ https://www.tensorflow.org/install/docker
 https://hub.docker.com/r/tensorflow/tensorflow/tags?page=1&ordering=last_updated&name=1.15
 
 https://github.com/tensorflow/tensorflow/blob/master/tensorflow/tools/dockerfiles/dockerfiles/gpu.Dockerfile
+
+```docker run -it --rm -v ~/dp:/dp michaelbornholdt/deep_profiler:v1```
